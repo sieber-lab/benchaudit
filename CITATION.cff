@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use BenchAudit, please cite the Chemical Science paper below."
+title: "BenchAudit"
+type: software
+version: "2.1"
+repository-code: "https://github.com/sieber-lab/benchaudit"
+url: "https://sieber-lab.github.io/benchaudit/"
+license: GPL-3.0
+authors:
+  - family-names: Schuh
+    given-names: Maximilian G.
+  - family-names: Daniluk
+    given-names: Aleksandra
+  - family-names: Sieber
+    given-names: Stephan A.
+preferred-citation:
+  type: article
+  title: "Auditing widely used biomolecular benchmarks reveals systematic data inconsistencies"
+  authors:
+    - family-names: Schuh
+      given-names: Maximilian G.
+    - family-names: Daniluk
+      given-names: Aleksandra
+    - family-names: Sieber
+      given-names: Stephan A.
+  journal: "Chemical Science"
+  year: 2026
+  volume: 17
+  issue: 36
+  start: 17455
+  end: 17467
+  doi: "10.1039/D6SC01799A"
+  url: "https://doi.org/10.1039/D6SC01799A"

@@ -4,10 +4,14 @@
 [![Publish to PyPI](https://github.com/sieber-lab/benchaudit/actions/workflows/publish-pypi.yml/badge.svg)](https://github.com/sieber-lab/benchaudit/actions/workflows/publish-pypi.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://github.com/sieber-lab/benchaudit/blob/main/pyproject.toml)
 [![Docs Website](https://img.shields.io/badge/docs-website-2b6cb0)](https://sieber-lab.github.io/benchaudit/)
-[![ChemRxiv preprint](https://img.shields.io/badge/ChemRxiv-preprint-0A7CFF)](https://doi.org/10.26434/chemrxiv.15000559/v1)
+[![Chem. Sci. paper](https://img.shields.io/badge/Chem.%20Sci.-10.1039%2FD6SC01799A-0A7CFF)](https://doi.org/10.1039/D6SC01799A)
+[![Chemistry World](https://img.shields.io/badge/Chemistry%20World-news-C8102E)](https://www.chemistryworld.com/news/benchmark-flaws-may-be-distorting-ai-drug-discovery-leaderboards/4024084.article)
+[![Blog post](https://img.shields.io/badge/blog-post-555555)](https://maximilianschuh.com/blog/benchmark-audit/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
 BenchAudit is a lightweight pipeline for auditing molecular property and drug–target interaction benchmarks. It standardizes SMILES strings, checks split hygiene, surfaces label conflicts and activity cliffs, and can run simple baseline models. Outputs are machine‑readable summaries and drill‑down tables you can inspect or feed into other tools.
+
+BenchAudit accompanies our open-access *Chemical Science* paper, [Auditing widely used biomolecular benchmarks reveals systematic data inconsistencies](https://doi.org/10.1039/D6SC01799A). For coverage and a plain-language overview, see the [Chemistry World news story](https://www.chemistryworld.com/news/benchmark-flaws-may-be-distorting-ai-drug-discovery-leaderboards/4024084.article) and the [accompanying blog post](https://maximilianschuh.com/blog/benchmark-audit/).
 
 ## Features
 - Config‑driven analysis of tabular, TDC, Polaris, and DTI datasets.
@@ -225,7 +229,30 @@ architecture is intrinsically invalid.
 - Docs: build with `sphinx-build -W --keep-going -b html docs/source docs/_build/html` (`docs/source/reference/api_objects.rst` provides autosummary-based API inventory).
 - Optional extras: Polaris datasets require `polaris-lib`; sequence alignment requires EMBOSS `stretcher`.
 
+## Citation
+If you use BenchAudit, please cite:
+
+> M. G. Schuh, A. Daniluk and S. A. Sieber, Auditing widely used biomolecular benchmarks reveals systematic data inconsistencies, *Chem. Sci.*, 2026, **17**, 17455–17467. DOI: [10.1039/D6SC01799A](https://doi.org/10.1039/D6SC01799A)
+
+```bibtex
+@article{schuh2026benchaudit,
+  title     = {Auditing widely used biomolecular benchmarks reveals systematic data inconsistencies},
+  author    = {Schuh, Maximilian G. and Daniluk, Aleksandra and Sieber, Stephan A.},
+  journal   = {Chemical Science},
+  year      = {2026},
+  volume    = {17},
+  number    = {36},
+  pages     = {17455--17467},
+  publisher = {Royal Society of Chemistry},
+  doi       = {10.1039/D6SC01799A},
+  url       = {https://doi.org/10.1039/D6SC01799A}
+}
+```
+
 ## References
-- BenchAudit preprint: <https://doi.org/10.26434/chemrxiv.15000559/v1>
+- BenchAudit paper (*Chem. Sci.*, 2026, open access): <https://doi.org/10.1039/D6SC01799A>
+- Chemistry World news coverage: [Benchmark flaws may be distorting AI drug-discovery leaderboards](https://www.chemistryworld.com/news/benchmark-flaws-may-be-distorting-ai-drug-discovery-leaderboards/4024084.article)
+- Blog post: [What if the benchmark is the problem?](https://maximilianschuh.com/blog/benchmark-audit/)
+- Earlier ChemRxiv preprint: <https://doi.org/10.26434/chemrxiv.15000559/v1>
 - CI workflow: [`.github/workflows/ci.yml`](.github/workflows/ci.yml)
 - `uv` docs: <https://docs.astral.sh/uv/>
